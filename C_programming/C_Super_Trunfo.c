@@ -6,8 +6,8 @@ int main(){
   
     // Declara as variáveis usadas para a primeira cidade
     char nome1[20];
-    char estado1[3]; // UF do Estado
-    char codigo_carta1[5]; // UF + 2 digitos
+    char estado1; // Um caractere para o estado (A-H)
+    char codigo_carta1[4]; 
     char nome_cidade1[20];
     int populacao1;
     float area1;
@@ -31,17 +31,16 @@ int main(){
     // 02. Início do preenchimento dos dados da primeira carta.
 
     // Solicita o estado da primeira cidade
-    printf("\nEm qual estado fica a primeira cidade, %s? (Digite a UF do estado) \n", nome1);
-    scanf("%s", estado1);
+    printf("\nEm qual estado (A-H) fica a primeira cidade, %s? (Digite apenas a letra)\n", nome1);
+    scanf(" %c", &estado1);
 
-    printf("Certo, a primeira cidade fica no %s.\n\n", estado1);
-
+    
     // Solicita a criação de um código para a primeira cidade
-    printf("Agora crie um código de 4 digitos para a cidade.\n");
+    printf("Agora crie um código de 3 digitos para a cidade.\n");
 
-    printf("Certifique-se de obedecer ao formato: UF + Número de 1 a 4.\n");
+    printf("Certifique-se de obedecer ao formato: Estado (A-H) + Número de 1 a 4.\n");
 
-    printf("Exemplo: CE01, onde CE é Ceará e 01 é o código escolhido\n\n");
+    printf("Exemplo: C01, onde C é estado e 01 é o código escolhido\n\n");
 
     printf("Digite o código escolhido abaixo: \n");
     scanf("%s", codigo_carta1);
@@ -73,7 +72,7 @@ int main(){
 
     printf("Nome da Cidade: %s\n", nome_cidade1);
     printf("Código: %s\n", codigo_carta1);
-    printf("Estado: %s\n", estado1);
+    printf("Estado: %c\n", estado1);
     printf("Área em KM²: %.2f\n", area1);
     printf("População: %d\n", populacao1);
     printf("PIB em R$ : %.2f\n", pib1);
@@ -82,8 +81,8 @@ int main(){
     // ------------------- Carta 02 -------------------
     
     // Declara as variáveis usadas para a segunda cidade
-    char estado2[3]; // UF do Estado
-    char codigo_carta2[5]; // UF + 2 digitos
+    char estado2; 
+    char codigo_carta2[4]; 
     char nome_cidade2[20];
     int populacao2;
     float area2;
@@ -92,20 +91,16 @@ int main(){
 
     printf("\nMuito bem, %s! a partir de agora você irá digitar os dados da segunda cidade.\n\n", nome1);
 
-    // 05. Solicita o preenchimento dos dados da segunda cidade
+     // Solicita o estado da segunda cidade
+    printf("\nEm qual estado (A-H) fica a segunda cidade, %s? (Digite apenas a letra)\n", nome1);
+    scanf(" %c", &estado1);
 
-    // Solicita o estado da segunda carta
-    printf("\nEm qual estado fica a segunda cidade, %s? (Digite a UF do estado) \n", nome1);
-    scanf("%s", estado2);
+    // Solicita a criação de um código para a segunda cidade
+    printf("Agora crie um código de 3 digitos para a cidade.\n");
 
-    printf("Certo, a segunda cidade fica no %s.\n\n", estado2);
-    
-    // Solicita a criação de um código para a segunda carta
-    printf("Agora crie um código de 4 digitos para a cidade.\n");
+    printf("Certifique-se de obedecer ao formato: Estado (A-H) + Número de 1 a 4.\n");
 
-    printf("Certifique-se de obedecer ao formato: UF + Número de 1 a 4.\n");
-
-    printf("Exemplo: CE01, onde CE é Ceará e 01 é o código escolhido\n\n");
+    printf("Exemplo: C01, onde C é estado e 01 é o código escolhido\n\n");
 
     printf("Digite o código escolhido abaixo: \n");
     scanf("%s", codigo_carta2);
@@ -138,7 +133,7 @@ int main(){
 
     printf("Nome da Cidade: %s\n", nome_cidade2);
     printf("Código: %s\n", codigo_carta2);
-    printf("Estado: %s\n", estado2);
+    printf("Estado: %c\n", estado2);
     printf("Área em KM²: %.2f\n", area2);
     printf("População: %d\n", populacao2);
     printf("PIB em R$ : %.2f\n", pib2);
